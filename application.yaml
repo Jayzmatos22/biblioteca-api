@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: biblioteca
+  datasource:
+    url: jdbc:postgresql://localhost:${POSTGRES_PORT:5432}/${POSTGRES_DB:biblioteca}
+    username: ${POSTGRES_USER:biblioteca}
+    password: ${POSTGRES_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
